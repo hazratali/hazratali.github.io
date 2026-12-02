@@ -12,7 +12,7 @@ nav_order: 4
 - **Guest Editor**, Frontiers in Bioinformatics, special issue on [AI and Large Language Models for Translational Neuroscience and Beyond](https://www.frontiersin.org/research-topics/82165/ai-and-large-language-models-for-translational-neuroscience-and-beyond).
 - **Guest Editor**, Frontiers in Imaging and Frontiers in Radiology, special issue on [Edge AI for Medical Imaging: Toward Sustainable, Explainable, and Real-Time Diagnostic Systems](https://www.frontiersin.org/research-topics/80114/edge-ai-for-medical-imaging-toward-sustainable-explainable-and-real-time-diagnostic-systems).
 - **Guest Editor**, Frontiers in Imaging, special issue on [The future of medicine: AI applications in medical imaging diagnostics](https://www.frontiersin.org/research-topics/73760/the-future-of-medicine-ai-applications-in-medical-imaging-diagnostics).
-- **Lead Guest Editor**, AI journal, special issue on [Multimodal Artificial Intelligence in Healthcare](https://www.mdpi.com/journal/ai/special_issues/5649465XRZ).
+- **Lead Guest Editor**, AI journal, special issue on Multimodal Artificial Intelligence in Healthcare
 - **Associate Editor** (since June 2025), Wiley Applied AI Letters
 - **Associate Editor** (since Dec 2024), Nature Scientific Reports
 - **Associate Editor** (since March 2018), IEEE Access
@@ -22,7 +22,7 @@ nav_order: 4
 - **Academic Editor** (since April 2023), IET Software
 - **Moderator and Host** (since September 2022) Health Informatics Research Clinic. [Read more here](https://alihazrat.medium.com/health-informatics-research-clinic-66f731b45bf9)
 - **Expert evaluator** (2025), Evaluator of Research Proposals at [Horizon Europe](https://marie-sklodowska-curie-actions.ec.europa.eu/actions/postdoctoral-fellowships), Marie Curie Postdoc Fellowship (MSCA-PF), Europe. 
-- **Expert evaluator** (2025), Evaluator of Research Proposals at[NIHR](https://www.nihr.ac.uk/), Advanced Fellowship of the National Institute for Health and Care Research, UK. 
+- **Expert evaluator** (2025), Evaluator of Research Proposals at [NIHR](https://www.nihr.ac.uk/), Advanced Fellowship of the National Institute for Health and Care Research, UK. 
 - **Expert evaluator** (2023-2024), Evaluator of Research Grant Proposals at [SyMeCo](https://symeco.lero.ie/), a Marie Skłodowska-Curie fellowship at **LERO** - the Science Foundation Ireland Research Centre for Software.
 
 ### Professional Activities - Journals  
@@ -67,8 +67,8 @@ nav_order: 4
 - **Lead co-chair**: [Special Session on Multimodal Generative AI in Healthcare](https://aiih.cc/special-session-multimodal-generative-ai-in-healthcare/) at the International Conference on Artificial Intelligence in Healthcare (AIiH 2026), in London, UK.
 - **Workshop chair and lead organizer**: [2nd Workshop on Foundation AI Models in Biomedical Imaging](https://hazratali.github.io/faibi2026/) at 2026 IEEE International Symposium on Biomedical Imaging, London, United Kingdom. [Website](https://biomedicalimaging.org/2026/)
 - **Session Chair and PC Member**: [Ethics of AI in Healthcare](https://aiih.cc/) at the International Conference on Artificial Intelligence in Healthcare (AIiH 2025), in Cambridge, UK.
-- **Lead co-chair**: [Special Session on Multimodal Generative AI in Healthcare](https://aiih.cc/mmgenaihealth/) at the International Conference on Artificial Intelligence in Healthcare (AIiH 2025), in Cambridge, UK.
-- **Lead co-chair**: [Special Session on AI in Surgery](https://hazratali.github.io/aisur/) at the 2025 Conference on Medical Image Understanding and Analysis, MIUA 2025, in Leeds, UK. [Website](https://conferences.leeds.ac.uk/miua/)
+- **Lead co-chair**: Special Session on Multimodal Generative AI in Healthcare at the International Conference on Artificial Intelligence in Healthcare (AIiH 2025), in Cambridge, UK.
+- **Lead co-chair**: [Special Session on AI in Surgery](https://hazratali.github.io/aisur/) at the 2025 Conference on Medical Image Understanding and Analysis, MIUA 2025, in Leeds, UK. 
 - **Area Chair**: 2025 IEEE International Joint Conference on Neural Networks, Rome, Italy. [Website](https://2025.ijcnn.org/) 
 - **Lead co-chair**: [Workshop on Foundation AI Models in Biomedical Imaging](https://hazratali.github.io/faibi2025/) at 2025 IEEE International Symposium on Biomedical Imaging, Houston, Texas, USA. [Website](https://biomedicalimaging.org/2025/)
 - **PC Chair**: Second International Conference on Forthcoming Networks and Sustainability in the AIoT Era, June 2025, Istanbul, Turkey [Website](https://fones-aiot.sci-conf.com/) 
@@ -103,8 +103,8 @@ nav_order: 4
 - **PC Member**: IEEE International Joint Conference on Neural Networks (IJCNN) 2022  
 - **PC Member**: IEEE International Conference on Pattern Recognition (ICPR 2022), Canada  
 - **PC Member/Reviewer**: Machine Learning for Health Symposium (ML4H) 2022  
-- **PC Member**: International Conference on Computing and Machine Intelligence 2022. [Website](https://icmi.aiplustech.org/index.html)  
-- **PC Member**: International Conference on Machine Intelligence and Signal Processing 2022. [Website](https://misp2022.nitrr.ac.in/)  
+- **PC Member**: International Conference on Computing and Machine Intelligence 2022. 
+- **PC Member**: International Conference on Machine Intelligence and Signal Processing 2022. 
 - **PC Member/Reviewer**: Machine Learning for Health Symposium (ML4H) 2021  
 - **Reviewer**: International Conference on Artificial Neural Networks (ICANN) 2021  
 - **PC Member/Reviewer**: NeurIPS Workshop ML4Health 2020  
@@ -117,10 +117,10 @@ nav_order: 4
 - **PC Member**: ICET 2020 - IEEE International Conference on Emerging Technologies  
 - **Reviewer**: International Conference on Wireless Communications Signal Processing and Networking - IEEE WiSPNet 2018. 
 - **PC Member**: International Conference on Intelligent Technologies and Applications (INTAP) 2020, 2019, 2018.   
-- **PC Member**: International Conference on Latest Trends in Electrical Engineering & Computing Technologies (INTELLECT) 2019. [Website](http://intellect.pafkiet.edu.pk/)  
-- **PC Member**: Frontiers of Information Technology, FIT 2016 and FIT 2019. http://fit.edu.pk/ 
+- **PC Member**: International Conference on Latest Trends in Electrical Engineering & Computing Technologies (INTELLECT) 2019. 
+- **PC Member**: Frontiers of Information Technology, FIT 2016 and FIT 2019. 
 - **PC Member**: International Conference on Advanced Communication Technologies, ICACT 2017, ICACT 2018, ICACT 2019 http://www.icact.org/ 
-- **PC Member**: Reviewer, Frontiers of Information Technology FIT 2016, FIT 2018, FIT 2019 http://fit.edu.pk/  
+- **PC Member**: Reviewer, Frontiers of Information Technology FIT 2016, FIT 2018, FIT 2019 
 - **PC Member**: Review Committee Co-chair, City Informatics PhD Symposium, (CIPS 2014), City University London.
 - **PC Member**: Sub-Reviewer, AAAI Conference on Weblogs and Social Media, 2014.
 
