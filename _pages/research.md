@@ -94,7 +94,7 @@ Advances in sports medicine, rehabilitation applications and diagnostics of neur
 </div>
 
 ## Translation of atherosclerotic disease using CycleGAN
-> Read more about translation of atherosclerotic disease published in [Elsevier](https://www.sciencedirect.com/science/article/pii/S1746809423003191)
+Read more about translation of atherosclerotic disease published in [Elsevier](https://www.sciencedirect.com/science/article/pii/S1746809423003191)
 
 ---
 
@@ -119,7 +119,7 @@ Urdu is the national language of Pakistan and one of the major languages of the 
 
 The **UHaT dataset** can be obtained for free from [Kaggle](https://www.kaggle.com/hazrat/uhat-urdu-handwritten-text-dataset)
 
-​The UHaT dataset is now featured on the [IAPR Technical Committee 11 webpage](https://tc11.cvc.uab.es/datasets/UHaT_1). 
+​The UHaT dataset is now featured on the IAPR Technical Committee 11 webpage. 
 
 > Acknowledgements: This works has been funded by the research grant 21-790/SRGP/R&D/HEC/2016 of Higher Education Commission Islamabad (HEC).
 

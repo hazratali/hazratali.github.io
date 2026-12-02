@@ -22,7 +22,7 @@ nav_order: 4
 - **Academic Editor** (since April 2023), IET Software
 - **Moderator and Host** (since September 2022) Health Informatics Research Clinic. [Read more here](https://alihazrat.medium.com/health-informatics-research-clinic-66f731b45bf9)
 - **Expert evaluator** (2025), Evaluator of Research Proposals at [Horizon Europe](https://marie-sklodowska-curie-actions.ec.europa.eu/actions/postdoctoral-fellowships), Marie Curie Postdoc Fellowship (MSCA-PF), Europe. 
-- **Expert evaluator** (2025), Evaluator of Research Proposals at [NIHR](https://www.nihr.ac.uk/), Advanced Fellowship of the National Institute for Health and Care Research, UK. 
+- **Expert evaluator** (2025), Evaluator of Research Proposals at NIHR, Advanced Fellowship of the National Institute for Health and Care Research, UK. 
 - **Expert evaluator** (2023-2024), Evaluator of Research Grant Proposals at [SyMeCo](https://symeco.lero.ie/), a Marie Skłodowska-Curie fellowship at **LERO** - the Science Foundation Ireland Research Centre for Software.
 
 ### Professional Activities - Journals  
