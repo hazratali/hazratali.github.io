@@ -136,8 +136,8 @@ doi: 10.3233/JIFS-181136
 1.	Kashif Sultan, Hazrat Ali, Adeel Ahmad, Zhongshan Zhang."Call Details Record Analysis: A Spatiotemporal Exploration toward Mobile Traffic Classification and Optimization", Information, vol. 10, no. 6, pp. June 2019 
 doi: 10.3390/info10060192
 1.	Farhad Bulbul, Saiful Islam, Hazrat Ali, "3D Human Action Analysis and Recognition through GLAC descriptor on 2D Motion and Static Posture Images ", Multimedia Tools and Applications, August 2019, Vol. 78, no. 15, pp 21085–21111  
-https://doi.org/10.1007/s11042-019-7365-2 [IF:2.1]
-1.	Sulaiman Khan, Hazrat Ali, Zahid Ullah, Nasru Minallah, Shahid Maqsood and Abdul Hafeez, “KNN and ANN-based Recognition of Handwritten Pashto Letters using Zoning Features” International Journal of Advanced Computer Science and Applications (IJACSA), 9(10), Oct 2018, pp. 570 – 577. http://dx.doi.org/10.14569/IJACSA.2018.091070
+doi: 10.1007/s11042-019-7365-2 [IF:2.1]
+1.	Sulaiman Khan, Hazrat Ali, Zahid Ullah, Nasru Minallah, Shahid Maqsood and Abdul Hafeez, “KNN and ANN-based Recognition of Handwritten Pashto Letters using Zoning Features” International Journal of Advanced Computer Science and Applications (IJACSA), 9(10), Oct 2018, pp. 570 – 577. doi: 10.14569/IJACSA.2018.091070
 1.	Kashif Sultan, Hazrat Ali, Zhongshan Zhang, "Call Detail Records Driven Anomaly Detection and Traffic Prediction in Mobile Cellular Networks”, IEEE Access, vol. 6, 25 July 2018, 41728 - 41737. 
 doi: 10.1109/ACCESS.2018.2859756 [IF:3.557]
 1.	Kashif Sultan, Hazrat Ali, Zhongshan Zhang, 2018. "Big Data Perspective and Challenges in Next Generation Networks." Future Internet, 10, no. 7: 56, July 2018 
@@ -179,8 +179,7 @@ Doi: 10.1109/AIBThings58340.2023.10292475
 1. Hazrat Ali, Junaid Qadir, Tanvir Alam, Mowafa Househ, Zubair Shah, Revolutionizing Healthcare with Foundation AI Models, Studies in Health Technology and Informatics, Volume 305: Healthcare Transformation with Informatics and Artificial Intelligence pp. 469 – 470. 
 Doi: 10.3233/SHTI230533
 1. Hazrat Ali, Christer Grönlund, Zubair Shah;  Leveraging GANs for Data Scarcity of COVID-19: Beyond the Hype, 2023 IEEE/CVF Conference on Computer Vision and Pattern Recognition Workshops (CVPRW), Vancouver, BC, Canada, 2023, pp. 659-667, doi: 10.1109/CVPRW59228.2023.00073.
-1. Kinza Rohail, Saba Bashir, Hazrat Ali, Tanvir Alam, Sheheryar Khan, Jia Wu, Pingjun Chen & Rizwan Qureshi (2023). Understanding Tumor Micro Environment Using Graph Theory. In: Zheng, Y., Keleş, H.Y., Koniusz, P. (eds) Computer Vision – ACCV 2022 Workshops. ACCV 2022. Lecture Notes in Computer Science, vol 13848. Springer, Cham. 
-https://doi.org/10.1007/978-3-031-27066-6_7
+1. Kinza Rohail, Saba Bashir, Hazrat Ali, Tanvir Alam, Sheheryar Khan, Jia Wu, Pingjun Chen & Rizwan Qureshi (2023). Understanding Tumor Micro Environment Using Graph Theory. In: Zheng, Y., Keleş, H.Y., Koniusz, P. (eds) Computer Vision – ACCV 2022 Workshops. ACCV 2022. Lecture Notes in Computer Science, vol 13848. Springer, Cham. doi: 10.1007/978-3-031-27066-6_7
 1.	Hazrat Ali, Shafaq Murad, Zubair Shah, Spot the fake lungs: Generating Synthetic Medical Images using Neural Diffusion Models, 30th Irish Conference on Artificial Intelligence and Cognitive Science, December 2022, Cork, Ireland. 
 Doi: 10.1007/978-3-031-26438-2_3
 1.	Usama, Rizwan Qureshi, Hazrat Ali et al, Brain Tumor Synthetic Data Generation with Adaptive StyleGANs, 30th Irish Conference on Artificial Intelligence and Cognitive Science, December 2022, Cork, Ireland. 
