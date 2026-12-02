@@ -5,4 +5,4 @@ MSc Thesis title:
 
 Graduated July 2018. Now Postdoc at University of Galway, Ireland. 
 
-Talha is now a Research Fellow at the [Insight Research Ireland Centre for Data Analytics and Visual Intelligence Lab](https://www.insight-centre.org/our-team/talha-iqbal/), University of Galway, Ireland.
+Talha is now a Research Fellow at the Insight Research Ireland Centre for Data Analytics and Visual Intelligence Lab, University of Galway, Ireland.
