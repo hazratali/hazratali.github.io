@@ -1,6 +1,6 @@
 ---
 layout: post
-title: Paper published in Wiley International Journal of Intelligent Systems
+title: Paper published on DeepFakes
 date: 2026-11-25 17:22:00-0400
 inline: false
 related_posts: false

@@ -43,16 +43,18 @@ doi: 10.3233/SHTI210911
 doi: 10.1007/978-3-030-40977-7_21
 
 ## Journals
-1. Syed Azmul Hasan, Mowmita Pervin Hera, Afroza Lona Mim, M. M. Jihad Hossain, Hazrat Ali, Mohammad Farhad Bulbul (2026), Beyond Frame‐Level Accuracy: Analyzing Video‐Level Stability in Transformer‐Based Deepfake Forensics. International Journal of Intelligent Systems, 19 October 2026. doi:10.1155/int/6801006 [IF:4.8]
+1.	Mowmita Parvin Hera, Hazrat Ali, Seungmin Rho, Mi Young Lee, Hyungjoon Kim, Mohammad Farhad Bulbul, Fine-Grained Breed Recognition Using Dual-Path Vision Transformers, Computer Modeling in Engineering & Sciences, 3 Dec 2026. Doi: 10.32604/cmes.2027.091195 [IF: 2.9]
+
+1. Syed Azmul Hasan, Mowmita Pervin Hera, Afroza Lona Mim, M. M. Jihad Hossain, Hazrat Ali, Mohammad Farhad Bulbul (2026), Beyond Frame‐Level Accuracy: Analyzing Video‐Level Stability in Transformer‐Based Deepfake Forensics. International Journal of Intelligent Systems, 19 October 2026. doi:10.1155/int/6801006 [IF: 4.8]
 1. Amgad Muneer, Kai Zhang, Ibraheem Hamdi, Rizwan Qureshi, Muhammad Waqas, Shereen Fouad, Hazrat Ali, Syed Muhammad Anwar, Jia Wu, 2026, Foundation Models in Biomedical Imaging: Turning Hype into Reality, Nature Biomedical Engineering, Vol. 10, August 2026, pp. 1557–1575, doi: 10.1038/s41551-026-01762-z. [IF:26]  
 1. Kareem, Muhammad Shoaib, Madiha Amjad, Saba Aslam, Abdur Rasool*, Mutiullah Jamil, and Hazrat Ali*. 2026. "GCE: A Framework for Interpretable Nonlinear Hazard Modeling in Cardiac Sarcoma Survival Using SEER Data" Bioengineering 13, no. 8: 891. 
 Doi: 10.3390/bioengineering13080891 
-1. Ruhul Amin Khalil, Kashif Ahmad, Hazrat Ali, 2026, Redefining Elderly Care with Agentic AI: Challenges and Opportunities, IEEE Open Journal of Computer Society, Jan 2026. pp.1-18.  doi: 10.1109/OJCS.2026.3650842 [IF:8.2]
+1. Ruhul Amin Khalil, Kashif Ahmad, Hazrat Ali, 2026, Redefining Elderly Care with Agentic AI: Challenges and Opportunities, IEEE Open Journal of Computer Society, Jan 2026. pp.1-18.  doi: 10.1109/OJCS.2026.3650842 [IF: 8.2]
 1. Hannan, Abdul, Zahid Mahmood, Rizwan Qureshi, and Hazrat Ali*. 2025. “Enhancing Diabetic Retinopathy Classification Accuracy through Dual-Attention Mechanism in Deep Learning.” Computer Methods in Biomechanics and Biomedical Engineering: Imaging & Visualization 13 (1), July 2025. doi:10.1080/21681163.2025.2539079. [IF: 1.3]
 1. Atifa Kalsoom, M. A. Iftikhar, Amjad Ali, Zubair Shah, Shidin Balakrishnan and Hazrat Ali. A deep convolutional neural network-based novel class balancing for imbalance data segmentation. Sci Rep 15, 21881 (2025). 
-Doi: 10.1038/s41598-025-04952-y [IF:3.9]
+Doi: 10.1038/s41598-025-04952-y [IF: 3.9]
 1. Muhammad Rafiq, Hazrat Ali*, Ghulam Mujtaba, Zubair Shah and Shoaib Azmat, 2025. Cross modality medical image synthesis for improving liver segmentation. Computer Methods in Biomechanics and Biomedical Engineering: Imaging & Visualization, 13(1), May 2025, p.2476702.
-Doi: 10.1080/21681163.2025.2476702 [IF:1.3]
+Doi: 10.1080/21681163.2025.2476702 [IF: 1.3]
 1. Nazir Jan, Nasru Minallah, Madiha Sher, Muhammad Wasim, Shahid Khan, Amal Al‐Rasheed, and Hazrat Ali*., Advanced Mineral Deposit Mapping via Deep Learning and SVM Integration With Remote Sensing Imaging Data. Engineering Reports, November 2024, p.e13031. 
 doi: 10.1002/eng2.13031 [IF: 1.8]
 1. Fatimaelzahraa Ali Ahmed, Mahmoud Yousef, Mariam Ali Ahmed, Hasan Omar Ali, Anns Mahboob, Hazrat Ali, Zubair Shah, Omar Aboumarzouk, Abdulla Al Ansari, and Shidin Balakrishnan, Deep Learning for Surgical Instrument Recognition and Segmentation in Robotic-Assisted Surgeries: A Systematic Review, Artificial Intelligence Review, November 2024. 
