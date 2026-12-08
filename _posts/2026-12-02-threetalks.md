@@ -6,6 +6,7 @@ description: A reflection on my experience giving three invited talks in a span 
 tags: seminar conference talk research
 categories: talks
 tabs: true
+featured: true
 ---
 # Three Invited Talks in Three Cities from One Desk
 

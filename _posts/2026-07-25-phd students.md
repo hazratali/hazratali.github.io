@@ -6,6 +6,7 @@ description:
 tags: phd, scholarships, funding
 categories: phd
 tabs: true
+featured: true
 ---
 
 # Future PhD Students
