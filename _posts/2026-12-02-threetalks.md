@@ -10,7 +10,7 @@ featured: true
 ---
 # Three Invited Talks in Three Cities from One Desk
 
-![ICEAI 2026 conference flyer](/assets/img/threetalks3.png)
+![ICEAI 2026 conference flyer](/assets/img/threetalks3.jpg)
 
 Last week I gave three keynote and invited talks at conferences across three different cities. These were hosted at:
 
@@ -19,10 +19,10 @@ Last week I gave three keynote and invited talks at conferences across three dif
 - 3rd International Conference on Recent Advances in Computer Science & Information Technology (RACSIT 2026), 24–26 November 2026, hosted by the _University of Education, Lahore_.
 - International Conference on Computing, AI, Quantum Intelligence and Future Technologies (ICCAQI2026), 25–26 November 2026, hosted by _Yenepoya University_.
 
-The audiences were all different, but one question ran through every talk: **how do we use AI responsibly?**
+> The audiences were all different, but one question ran through every talk - How do we use AI responsibly?
 
 
-### The Talks
+## The Talks
 - At ICEAI 2026 (hosted by UET Mardan), I spoke on "Our obsession with the use of AI". The RACSIT talk overlapped with the previous talk, pushing to move beyond the AI noise and again highlighting the importance of using and reporting AI responsibly.
 
 - At ICCAQI2026, I focused on advances in medical imaging driven by deep learning and generative AI. That included our work on image-to-image translation and domain adaptation for atherosclerosis data across MRI, ultrasound, and CT.
@@ -32,14 +32,14 @@ Across the sessions covering healthcare AI, I came back to the same point: AI ne
 ![title slide](/assets/img/threetalks6.png)
 
 
-### Setting the stage with a laugh
+## Setting the stage with a laugh
 I opened with something light: a short, funny video showing how easily we over-rely on technology. Most of us have trusted a device or app more than we should have, and a quick laugh gets people to admit it.
 
 The video had a serious point behind it. Once everyone has laughed at how much we hand over to technology in everyday life, it is easier to ask a harder question: what happens when we hand over too much in a hospital, a clinic, or a diagnostic lab?
 
 
 
-### The deadly sins of medical AI
+## The deadly sins of medical AI
 The core of the healthcare talks focused on what are referred to as the "deadly sins" in medical AI—recurring pitfalls in how healthcare AI systems get designed, evaluated, deployed, and reported. They keep turning up, and they can turn a promising model into a risky one.
 
 ![the deadly sins in medical ai](/assets/img/threetalks4.png)
