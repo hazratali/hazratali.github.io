@@ -10,6 +10,7 @@ nav_order: 4
 
 
 ## Selected Talks
+- **Invited Talk**: Thinking outside the AI Bubble, invited talk hosted by SIDLab in collaboration with Google Developers Group - on campus, University of Engineering and Technology Peshawar, 23 December 2026. [Slides available here](/assets/pdf/slides-hazrat-ai-bubble-uetpeshawar-2026.pdf)
 - **Keynote Talk**: Lets move beyond the AI noise, keynote talk at the 3rd International Conference on Recent Advances in Computer Science and Information Technology (RACSIT-2026), 24-26 Nov 2026, Lahore, invited by University of Education. [Conference link](https://dv.ue.edu.pk/racsit2026/)
 - **Invited Talk**: Where Generative AI and LLMs meet healthcare, invited talk at the International Conference on Computing, AI, Quantum Intelligence and Future Technologies (ICCAQI 2026), 25 – 26 November, 2026. [Conference link](https://www.iccaqi.in/)
 - **Invited Panelist**: AI and Data Storytelling and Community Voices, panel discussion at the Scottish Talent Summit, Fife, Scotland, held on 27 October 2026. Hosted by DataKirk. [Link to the summit](https://scottishtalentsummit.com/summit-series/fife).
