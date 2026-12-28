@@ -22,10 +22,12 @@ Last week I gave three keynote and invited talks at conferences across three dif
 > The audiences were all different, but one question ran through every talk - How do we use AI responsibly?
 
 
-## The Talks
-- At ICEAI 2026 (hosted by UET Mardan), I spoke on "Our obsession with the use of AI". The RACSIT talk overlapped with the previous talk, pushing to move beyond the AI noise and again highlighting the importance of using and reporting AI responsibly.
 
-- At ICCAQI2026, I focused on advances in medical imaging driven by deep learning and generative AI. That included our work on image-to-image translation and domain adaptation for atherosclerosis data across MRI, ultrasound, and CT.
+## The Talks
+At ICEAI 2026 (hosted by UET Mardan), I spoke on "Our obsession with the use of AI". Next, I moved to RACSIT 2026 conference where my talk overlapped with the previous talk, pushing to move beyond the **AI noise** and again highlighting the importance of using and reporting AI responsibly.
+
+
+At ICCAQI2026, I focused on advances in medical imaging driven by deep learning and generative AI. That included our work on image-to-image translation and domain adaptation for atherosclerosis data across MRI, ultrasound, and CT.
 
 Across the sessions covering healthcare AI, I came back to the same point: AI needs a sense of responsibility, and that matters most in healthcare, where over-reliance on AI model can be costly.
 
@@ -57,6 +59,7 @@ Responsibility at every stage. I closed with a three-part take-away:
 1.	Use AI with responsibility. Treat AI output as support for human judgment, not a replacement for it.
 2.	Build AI with responsibility. Think about data, bias, validation, and real-world conditions from the start.
 3.	Report AI with responsibility. Describe what a system can and cannot do honestly and transparently, so others can trust it and check it.
+
 Responsibility is not a single checkpoint. It belongs to everyone involved in an AI system, from the developer to the end user.
 
 
